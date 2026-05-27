@@ -1,0 +1,788 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 魔术师
+      - strong [ref=e6]: 饰品行情终端
+    - navigation "主导航" [ref=e7]:
+      - link "饰品市场" [ref=e8] [cursor=pointer]:
+        - /url: "#market"
+      - link "权重模型" [ref=e9] [cursor=pointer]:
+        - /url: "#weights"
+      - link "数据说明" [ref=e10] [cursor=pointer]:
+        - /url: "#data-note"
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - paragraph [ref=e14]: MAGICIAN MARKET TERMINAL
+        - heading "饰品余额路径与跨平台报价" [level=1] [ref=e15]
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: 结果
+          - strong [ref=e19]: "20"
+        - generic [ref=e20]:
+          - generic [ref=e21]: 最高放大
+          - strong [ref=e22]: 1.48x
+        - generic [ref=e23]:
+          - generic [ref=e24]: 数据
+          - strong [ref=e25]: 模拟
+    - generic [ref=e26]:
+      - generic "交易路径" [ref=e27]:
+        - button "人民币 → Steam 余额" [ref=e28] [cursor=pointer]
+        - button "Steam 余额 → 人民币" [ref=e29] [cursor=pointer]
+      - textbox "搜索饰品" [ref=e30]:
+        - /placeholder: 搜索 AK、AWP、箱子、贴纸、高成交...
+      - combobox "排序方式" [ref=e31]:
+        - option "综合评分" [selected]
+        - option "放大率"
+        - option "回收率"
+        - option "7 天成交量"
+        - option "7 天波动"
+        - option "更新时间"
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - button "稳健" [ref=e34] [cursor=pointer]
+        - button "均衡" [ref=e35] [cursor=pointer]
+        - button "激进" [ref=e36] [cursor=pointer]
+        - button "自定义" [ref=e37] [cursor=pointer]
+      - paragraph [ref=e38]: 权重表示你更看重哪些因素；系统会自动按比例换算为 100%。 当前输入合计 100%，实际计算已归一化。
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]: 收益
+        - slider "收益 30%" [disabled] [ref=e42]: "30"
+        - strong [ref=e43]: 30%
+      - generic [ref=e44]:
+        - generic [ref=e45]: 流动性
+        - slider "流动性 25%" [disabled] [ref=e46]: "25"
+        - strong [ref=e47]: 25%
+      - generic [ref=e48]:
+        - generic [ref=e49]: 稳定性
+        - slider "稳定性 15%" [disabled] [ref=e50]: "15"
+        - strong [ref=e51]: 15%
+      - generic [ref=e52]:
+        - generic [ref=e53]: 价差健康
+        - slider "价差健康 15%" [disabled] [ref=e54]: "15"
+        - strong [ref=e55]: 15%
+      - generic [ref=e56]:
+        - generic [ref=e57]: 手续费健康
+        - slider "手续费健康 15%" [disabled] [ref=e58]: "15"
+        - strong [ref=e59]: 15%
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - strong [ref=e62]: 价差健康
+        - paragraph [ref=e63]: 价差越小，买入和卖出之间的损耗越可控；价差过大时，表面收益更容易被挂单和价格变化吃掉。
+      - generic [ref=e64]:
+        - strong [ref=e65]: 手续费健康
+        - paragraph [ref=e66]: 手续费越低，最终到手越接近表面价差；手续费高时，原本看起来划算的路径可能被扣费抹平。
+    - generic [ref=e67]:
+      - generic [ref=e68]: 当前路径：第三方平台买入，Steam 卖出，核心指标为手续费后 Steam 余额放大率。
+      - table [ref=e70]:
+        - rowgroup [ref=e71]:
+          - row "排名 饰品 买入 卖出 到账 放大率 评分 成交 波动 数据" [ref=e72]:
+            - columnheader "排名" [ref=e73]
+            - columnheader "饰品" [ref=e74]
+            - columnheader "买入" [ref=e75]
+            - columnheader "卖出" [ref=e76]
+            - columnheader "到账" [ref=e77]
+            - columnheader "放大率" [ref=e78]
+            - columnheader "评分" [ref=e79]
+            - columnheader "成交" [ref=e80]
+            - columnheader "波动" [ref=e81]
+            - columnheader "数据" [ref=e82]
+        - rowgroup [ref=e83]:
+          - row "1 USP-S | 通往地狱 门票 久经沙场 USP-S USP-S | 通往地狱 门票 久经沙场 USP-S · 枪皮 · 久经沙场 ECO ¥11.52 Steam ¥20.00 ¥17.00 Steam 手续费后余额 1.48x 74 24 小时内 740 / 7 天 5.0% 较新" [ref=e84] [cursor=pointer]:
+            - cell "1" [ref=e85]:
+              - generic [ref=e86]: "1"
+            - cell "USP-S | 通往地狱 门票 久经沙场 USP-S USP-S | 通往地狱 门票 久经沙场 USP-S · 枪皮 · 久经沙场" [ref=e87]:
+              - generic [ref=e88]:
+                - generic [ref=e89]:
+                  - img "USP-S | 通往地狱 门票 久经沙场"
+                  - generic [ref=e90]: USP-S
+                - generic [ref=e91]:
+                  - button "USP-S | 通往地狱 门票 久经沙场" [ref=e92]
+                  - generic [ref=e93]: USP-S · 枪皮 · 久经沙场
+            - cell "ECO ¥11.52" [ref=e94]:
+              - button "ECO ¥11.52" [ref=e95]:
+                - strong [ref=e96]: ECO
+                - generic [ref=e97]: ¥11.52
+            - cell "Steam ¥20.00" [ref=e98]:
+              - button "Steam ¥20.00" [ref=e99]:
+                - strong [ref=e100]: Steam
+                - generic [ref=e101]: ¥20.00
+            - cell "¥17.00 Steam 手续费后余额" [ref=e102]:
+              - strong [ref=e103]: ¥17.00
+              - generic [ref=e104]: Steam 手续费后余额
+            - cell "1.48x" [ref=e105]
+            - cell "74" [ref=e106]:
+              - generic [ref=e107]: "74"
+            - cell "24 小时内 740 / 7 天" [ref=e108]:
+              - strong [ref=e109]: 24 小时内
+              - generic [ref=e110]: 740 / 7 天
+            - cell "5.0%" [ref=e111]
+            - cell "较新" [ref=e112]:
+              - generic [ref=e113]: 较新
+          - row "2 贴纸 | 挑战者 Sticker 贴纸 | 挑战者 Sticker · 贴纸 · 无磨损 ECO ¥1.54 Steam ¥2.80 ¥2.38 Steam 手续费后余额 1.55x 71 24 小时内 1300 / 7 天 12.0% 可参考" [ref=e114] [cursor=pointer]:
+            - cell "2" [ref=e115]:
+              - generic [ref=e116]: "2"
+            - cell "贴纸 | 挑战者 Sticker 贴纸 | 挑战者 Sticker · 贴纸 · 无磨损" [ref=e117]:
+              - generic [ref=e118]:
+                - generic [ref=e119]:
+                  - img "贴纸 | 挑战者"
+                  - generic [ref=e120]: Sticker
+                - generic [ref=e121]:
+                  - button "贴纸 | 挑战者" [ref=e122]
+                  - generic [ref=e123]: Sticker · 贴纸 · 无磨损
+            - cell "ECO ¥1.54" [ref=e124]:
+              - button "ECO ¥1.54" [ref=e125]:
+                - strong [ref=e126]: ECO
+                - generic [ref=e127]: ¥1.54
+            - cell "Steam ¥2.80" [ref=e128]:
+              - button "Steam ¥2.80" [ref=e129]:
+                - strong [ref=e130]: Steam
+                - generic [ref=e131]: ¥2.80
+            - cell "¥2.38 Steam 手续费后余额" [ref=e132]:
+              - strong [ref=e133]: ¥2.38
+              - generic [ref=e134]: Steam 手续费后余额
+            - cell "1.55x" [ref=e135]
+            - cell "71" [ref=e136]:
+              - generic [ref=e137]: "71"
+            - cell "24 小时内 1300 / 7 天" [ref=e138]:
+              - strong [ref=e139]: 24 小时内
+              - generic [ref=e140]: 1300 / 7 天
+            - cell "12.0%" [ref=e141]
+            - cell "可参考" [ref=e142]:
+              - generic [ref=e143]: 可参考
+          - row "3 AK-47 | 深板岩 久经沙场 AK-47 AK-47 | 深板岩 久经沙场 AK-47 · 枪皮 · 久经沙场 ECO ¥23.04 Steam ¥36.00 ¥30.60 Steam 手续费后余额 1.33x 70 24 小时内 900 / 7 天 4.0% 较新" [ref=e144] [cursor=pointer]:
+            - cell "3" [ref=e145]:
+              - generic [ref=e146]: "3"
+            - cell "AK-47 | 深板岩 久经沙场 AK-47 AK-47 | 深板岩 久经沙场 AK-47 · 枪皮 · 久经沙场" [ref=e147]:
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - img "AK-47 | 深板岩 久经沙场"
+                  - generic [ref=e150]: AK-47
+                - generic [ref=e151]:
+                  - button "AK-47 | 深板岩 久经沙场" [ref=e152]
+                  - generic [ref=e153]: AK-47 · 枪皮 · 久经沙场
+            - cell "ECO ¥23.04" [ref=e154]:
+              - button "ECO ¥23.04" [ref=e155]:
+                - strong [ref=e156]: ECO
+                - generic [ref=e157]: ¥23.04
+            - cell "Steam ¥36.00" [ref=e158]:
+              - button "Steam ¥36.00" [ref=e159]:
+                - strong [ref=e160]: Steam
+                - generic [ref=e161]: ¥36.00
+            - cell "¥30.60 Steam 手续费后余额" [ref=e162]:
+              - strong [ref=e163]: ¥30.60
+              - generic [ref=e164]: Steam 手续费后余额
+            - cell "1.33x" [ref=e165]
+            - cell "70" [ref=e166]:
+              - generic [ref=e167]: "70"
+            - cell "24 小时内 900 / 7 天" [ref=e168]:
+              - strong [ref=e169]: 24 小时内
+              - generic [ref=e170]: 900 / 7 天
+            - cell "4.0%" [ref=e171]
+            - cell "较新" [ref=e172]:
+              - generic [ref=e173]: 较新
+          - row "4 梦魇武器箱 Case 梦魇武器箱 Case · 箱子 · 无磨损 ECO ¥4.42 Steam ¥6.90 ¥5.87 Steam 手续费后余额 1.33x 70 24 小时内 2700 / 7 天 7.0% 较新" [ref=e174] [cursor=pointer]:
+            - cell "4" [ref=e175]:
+              - generic [ref=e176]: "4"
+            - cell "梦魇武器箱 Case 梦魇武器箱 Case · 箱子 · 无磨损" [ref=e177]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - img "梦魇武器箱"
+                  - generic [ref=e180]: Case
+                - generic [ref=e181]:
+                  - button "梦魇武器箱" [ref=e182]
+                  - generic [ref=e183]: Case · 箱子 · 无磨损
+            - cell "ECO ¥4.42" [ref=e184]:
+              - button "ECO ¥4.42" [ref=e185]:
+                - strong [ref=e186]: ECO
+                - generic [ref=e187]: ¥4.42
+            - cell "Steam ¥6.90" [ref=e188]:
+              - button "Steam ¥6.90" [ref=e189]:
+                - strong [ref=e190]: Steam
+                - generic [ref=e191]: ¥6.90
+            - cell "¥5.87 Steam 手续费后余额" [ref=e192]:
+              - strong [ref=e193]: ¥5.87
+              - generic [ref=e194]: Steam 手续费后余额
+            - cell "1.33x" [ref=e195]
+            - cell "70" [ref=e196]:
+              - generic [ref=e197]: "70"
+            - cell "24 小时内 2700 / 7 天" [ref=e198]:
+              - strong [ref=e199]: 24 小时内
+              - generic [ref=e200]: 2700 / 7 天
+            - cell "7.0%" [ref=e201]
+            - cell "较新" [ref=e202]:
+              - generic [ref=e203]: 较新
+          - row "5 反冲武器箱 Case 反冲武器箱 Case · 箱子 · 无磨损 ECO ¥2.69 Steam ¥4.10 ¥3.48 Steam 手续费后余额 1.29x 69 24 小时内 3100 / 7 天 6.0% 较新" [ref=e204] [cursor=pointer]:
+            - cell "5" [ref=e205]:
+              - generic [ref=e206]: "5"
+            - cell "反冲武器箱 Case 反冲武器箱 Case · 箱子 · 无磨损" [ref=e207]:
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - img "反冲武器箱"
+                  - generic [ref=e210]: Case
+                - generic [ref=e211]:
+                  - button "反冲武器箱" [ref=e212]
+                  - generic [ref=e213]: Case · 箱子 · 无磨损
+            - cell "ECO ¥2.69" [ref=e214]:
+              - button "ECO ¥2.69" [ref=e215]:
+                - strong [ref=e216]: ECO
+                - generic [ref=e217]: ¥2.69
+            - cell "Steam ¥4.10" [ref=e218]:
+              - button "Steam ¥4.10" [ref=e219]:
+                - strong [ref=e220]: Steam
+                - generic [ref=e221]: ¥4.10
+            - cell "¥3.48 Steam 手续费后余额" [ref=e222]:
+              - strong [ref=e223]: ¥3.48
+              - generic [ref=e224]: Steam 手续费后余额
+            - cell "1.29x" [ref=e225]
+            - cell "69" [ref=e226]:
+              - generic [ref=e227]: "69"
+            - cell "24 小时内 3100 / 7 天" [ref=e228]:
+              - strong [ref=e229]: 24 小时内
+              - generic [ref=e230]: 3100 / 7 天
+            - cell "6.0%" [ref=e231]
+            - cell "较新" [ref=e232]:
+              - generic [ref=e233]: 较新
+          - row "6 AWP | 巨虫传说 略有磨损 AWP AWP | 巨虫传说 略有磨损 AWP · 枪皮 · 略有磨损 ECO ¥27.84 Steam ¥45.00 ¥38.25 Steam 手续费后余额 1.37x 69 24 小时内 488 / 7 天 7.0% 可参考" [ref=e234] [cursor=pointer]:
+            - cell "6" [ref=e235]:
+              - generic [ref=e236]: "6"
+            - cell "AWP | 巨虫传说 略有磨损 AWP AWP | 巨虫传说 略有磨损 AWP · 枪皮 · 略有磨损" [ref=e237]:
+              - generic [ref=e238]:
+                - generic [ref=e239]:
+                  - img "AWP | 巨虫传说 略有磨损"
+                  - generic [ref=e240]: AWP
+                - generic [ref=e241]:
+                  - button "AWP | 巨虫传说 略有磨损" [ref=e242]
+                  - generic [ref=e243]: AWP · 枪皮 · 略有磨损
+            - cell "ECO ¥27.84" [ref=e244]:
+              - button "ECO ¥27.84" [ref=e245]:
+                - strong [ref=e246]: ECO
+                - generic [ref=e247]: ¥27.84
+            - cell "Steam ¥45.00" [ref=e248]:
+              - button "Steam ¥45.00" [ref=e249]:
+                - strong [ref=e250]: Steam
+                - generic [ref=e251]: ¥45.00
+            - cell "¥38.25 Steam 手续费后余额" [ref=e252]:
+              - strong [ref=e253]: ¥38.25
+              - generic [ref=e254]: Steam 手续费后余额
+            - cell "1.37x" [ref=e255]
+            - cell "69" [ref=e256]:
+              - generic [ref=e257]: "69"
+            - cell "24 小时内 488 / 7 天" [ref=e258]:
+              - strong [ref=e259]: 24 小时内
+              - generic [ref=e260]: 488 / 7 天
+            - cell "7.0%" [ref=e261]
+            - cell "可参考" [ref=e262]:
+              - generic [ref=e263]: 可参考
+          - row "7 AK-47 | 红线 略有磨损 AK-47 AK-47 | 红线 略有磨损 AK-47 · 枪皮 · 略有磨损 ECO ¥74.88 Steam ¥126.00 ¥107.10 Steam 手续费后余额 1.43x 69 24 小时内 315 / 7 天 8.0% 较新" [ref=e264] [cursor=pointer]:
+            - cell "7" [ref=e265]:
+              - generic [ref=e266]: "7"
+            - cell "AK-47 | 红线 略有磨损 AK-47 AK-47 | 红线 略有磨损 AK-47 · 枪皮 · 略有磨损" [ref=e267]:
+              - generic [ref=e268]:
+                - generic [ref=e269]:
+                  - img "AK-47 | 红线 略有磨损"
+                  - generic [ref=e270]: AK-47
+                - generic [ref=e271]:
+                  - button "AK-47 | 红线 略有磨损" [ref=e272]
+                  - generic [ref=e273]: AK-47 · 枪皮 · 略有磨损
+            - cell "ECO ¥74.88" [ref=e274]:
+              - button "ECO ¥74.88" [ref=e275]:
+                - strong [ref=e276]: ECO
+                - generic [ref=e277]: ¥74.88
+            - cell "Steam ¥126.00" [ref=e278]:
+              - button "Steam ¥126.00" [ref=e279]:
+                - strong [ref=e280]: Steam
+                - generic [ref=e281]: ¥126.00
+            - cell "¥107.10 Steam 手续费后余额" [ref=e282]:
+              - strong [ref=e283]: ¥107.10
+              - generic [ref=e284]: Steam 手续费后余额
+            - cell "1.43x" [ref=e285]
+            - cell "69" [ref=e286]:
+              - generic [ref=e287]: "69"
+            - cell "24 小时内 315 / 7 天" [ref=e288]:
+              - strong [ref=e289]: 24 小时内
+              - generic [ref=e290]: 315 / 7 天
+            - cell "8.0%" [ref=e291]
+            - cell "较新" [ref=e292]:
+              - generic [ref=e293]: 较新
+          - row "AK-47 | 红线 略有磨损 AK-47 价格分析 AK-47 | 红线 略有磨损 更适合希望快速倒余额、少等成交的用户。 展开饰品研究台 交易路径 ECO 买入 → Steam 卖出 人民币在第三方平台买入饰品，再到 Steam 出售换成余额。 手续费后到账 ¥124.24 Steam 手续费后余额 Steam 买卖盘 最高订购 ¥98.25 最低售价 ¥146.16 最高订购是当前买家愿意出的最高价；最低售价是当前卖家挂出的最低价。 风险原因 成交较快，主要看手续费和价差 价差约 10.8%，买卖之间会先损耗这部分空间。 7 天波动约 7.4%，挂单等待越久越需要留安全边际。 UU 买入 ¥88.67 Steam 到账 ¥124.24 净差价 ¥35.57 等效 71.4% 充值 BUFF 买入 ¥90.48 Steam 到账 ¥124.24 净差价 ¥33.76 等效 72.8% 充值 C5 买入 ¥93.19 Steam 到账 ¥124.24 净差价 ¥31.05 等效 75.0% 充值 ECO 买入 ¥86.86 Steam 到账 ¥124.24 净差价 ¥37.38 等效 69.9% 充值 IGXE 买入 ¥92.29 Steam 到账 ¥124.24 净差价 ¥31.95 等效 74.3% 充值 Steam 最低售价 ¥146.16 最高订购 ¥98.25" [ref=e294]:
+            - cell "AK-47 | 红线 略有磨损 AK-47 价格分析 AK-47 | 红线 略有磨损 更适合希望快速倒余额、少等成交的用户。 展开饰品研究台 交易路径 ECO 买入 → Steam 卖出 人民币在第三方平台买入饰品，再到 Steam 出售换成余额。 手续费后到账 ¥124.24 Steam 手续费后余额 Steam 买卖盘 最高订购 ¥98.25 最低售价 ¥146.16 最高订购是当前买家愿意出的最高价；最低售价是当前卖家挂出的最低价。 风险原因 成交较快，主要看手续费和价差 价差约 10.8%，买卖之间会先损耗这部分空间。 7 天波动约 7.4%，挂单等待越久越需要留安全边际。 UU 买入 ¥88.67 Steam 到账 ¥124.24 净差价 ¥35.57 等效 71.4% 充值 BUFF 买入 ¥90.48 Steam 到账 ¥124.24 净差价 ¥33.76 等效 72.8% 充值 C5 买入 ¥93.19 Steam 到账 ¥124.24 净差价 ¥31.05 等效 75.0% 充值 ECO 买入 ¥86.86 Steam 到账 ¥124.24 净差价 ¥37.38 等效 69.9% 充值 IGXE 买入 ¥92.29 Steam 到账 ¥124.24 净差价 ¥31.95 等效 74.3% 充值 Steam 最低售价 ¥146.16 最高订购 ¥98.25" [ref=e295]:
+              - generic [ref=e296]:
+                - generic [ref=e297]:
+                  - generic [ref=e298]:
+                    - img "AK-47 | 红线 略有磨损"
+                    - generic [ref=e299]: AK-47
+                  - generic [ref=e300]:
+                    - text: 价格分析
+                    - strong [ref=e301]: AK-47 | 红线 略有磨损
+                    - paragraph [ref=e302]: 更适合希望快速倒余额、少等成交的用户。
+                  - button "展开饰品研究台" [ref=e303] [cursor=pointer]
+                - generic [ref=e304]:
+                  - generic [ref=e305]:
+                    - text: 交易路径
+                    - strong [ref=e306]: ECO 买入 → Steam 卖出
+                    - paragraph [ref=e307]: 人民币在第三方平台买入饰品，再到 Steam 出售换成余额。
+                  - generic [ref=e308]:
+                    - text: 手续费后到账
+                    - strong [ref=e309]: ¥124.24
+                    - paragraph [ref=e310]: Steam 手续费后余额
+                  - generic [ref=e311]:
+                    - text: Steam 买卖盘
+                    - generic [ref=e312]:
+                      - strong [ref=e313]: 最高订购 ¥98.25
+                      - strong [ref=e314]: 最低售价 ¥146.16
+                    - paragraph [ref=e315]: 最高订购是当前买家愿意出的最高价；最低售价是当前卖家挂出的最低价。
+                  - generic [ref=e316]:
+                    - text: 风险原因
+                    - strong [ref=e317]: 成交较快，主要看手续费和价差
+                    - paragraph [ref=e318]: 价差约 10.8%，买卖之间会先损耗这部分空间。 7 天波动约 7.4%，挂单等待越久越需要留安全边际。
+                - generic [ref=e319]:
+                  - generic [ref=e320]:
+                    - text: UU
+                    - button "买入 ¥88.67" [ref=e321] [cursor=pointer]:
+                      - strong [ref=e322]: 买入 ¥88.67
+                    - generic [ref=e323]: Steam 到账 ¥124.24
+                    - generic [ref=e324]: 净差价 ¥35.57
+                    - generic [ref=e325]: 等效 71.4% 充值
+                  - generic [ref=e326]:
+                    - text: BUFF
+                    - button "买入 ¥90.48" [ref=e327] [cursor=pointer]:
+                      - strong [ref=e328]: 买入 ¥90.48
+                    - generic [ref=e329]: Steam 到账 ¥124.24
+                    - generic [ref=e330]: 净差价 ¥33.76
+                    - generic [ref=e331]: 等效 72.8% 充值
+                  - generic [ref=e332]:
+                    - text: C5
+                    - button "买入 ¥93.19" [ref=e333] [cursor=pointer]:
+                      - strong [ref=e334]: 买入 ¥93.19
+                    - generic [ref=e335]: Steam 到账 ¥124.24
+                    - generic [ref=e336]: 净差价 ¥31.05
+                    - generic [ref=e337]: 等效 75.0% 充值
+                  - generic [ref=e338]:
+                    - text: ECO
+                    - button "买入 ¥86.86" [ref=e339] [cursor=pointer]:
+                      - strong [ref=e340]: 买入 ¥86.86
+                    - generic [ref=e341]: Steam 到账 ¥124.24
+                    - generic [ref=e342]: 净差价 ¥37.38
+                    - generic [ref=e343]: 等效 69.9% 充值
+                  - generic [ref=e344]:
+                    - text: IGXE
+                    - button "买入 ¥92.29" [ref=e345] [cursor=pointer]:
+                      - strong [ref=e346]: 买入 ¥92.29
+                    - generic [ref=e347]: Steam 到账 ¥124.24
+                    - generic [ref=e348]: 净差价 ¥31.95
+                    - generic [ref=e349]: 等效 74.3% 充值
+                  - generic [ref=e350]:
+                    - text: Steam
+                    - button "最低售价 ¥146.16" [ref=e351] [cursor=pointer]:
+                      - strong [ref=e352]: 最低售价 ¥146.16
+                    - button "最高订购 ¥98.25" [ref=e353] [cursor=pointer]:
+                      - strong [ref=e354]: 最高订购 ¥98.25
+          - row "8 M4A1-S | 噩梦 久经沙场 M4A1-S M4A1-S | 噩梦 久经沙场 M4A1-S · 枪皮 · 久经沙场 ECO ¥52.80 Steam ¥89.00 ¥75.65 Steam 手续费后余额 1.43x 66 1 到 3 天 350 / 7 天 9.0% 较新" [ref=e355] [cursor=pointer]:
+            - cell "8" [ref=e356]:
+              - generic [ref=e357]: "8"
+            - cell "M4A1-S | 噩梦 久经沙场 M4A1-S M4A1-S | 噩梦 久经沙场 M4A1-S · 枪皮 · 久经沙场" [ref=e358]:
+              - generic [ref=e359]:
+                - generic [ref=e360]:
+                  - img "M4A1-S | 噩梦 久经沙场"
+                  - generic [ref=e361]: M4A1-S
+                - generic [ref=e362]:
+                  - button "M4A1-S | 噩梦 久经沙场" [ref=e363]
+                  - generic [ref=e364]: M4A1-S · 枪皮 · 久经沙场
+            - cell "ECO ¥52.80" [ref=e365]:
+              - button "ECO ¥52.80" [ref=e366]:
+                - strong [ref=e367]: ECO
+                - generic [ref=e368]: ¥52.80
+            - cell "Steam ¥89.00" [ref=e369]:
+              - button "Steam ¥89.00" [ref=e370]:
+                - strong [ref=e371]: Steam
+                - generic [ref=e372]: ¥89.00
+            - cell "¥75.65 Steam 手续费后余额" [ref=e373]:
+              - strong [ref=e374]: ¥75.65
+              - generic [ref=e375]: Steam 手续费后余额
+            - cell "1.43x" [ref=e376]
+            - cell "66" [ref=e377]:
+              - generic [ref=e378]: "66"
+            - cell "1 到 3 天 350 / 7 天" [ref=e379]:
+              - strong [ref=e380]: 1 到 3 天
+              - generic [ref=e381]: 350 / 7 天
+            - cell "9.0%" [ref=e382]
+            - cell "较新" [ref=e383]:
+              - generic [ref=e384]: 较新
+          - row "9 格洛克 18 | 时尚 略有磨损 Glock-18 格洛克 18 | 时尚 略有磨损 Glock-18 · 枪皮 · 略有磨损 ECO ¥17.28 Steam ¥29.00 ¥24.65 Steam 手续费后余额 1.43x 62 1 到 3 天 260 / 7 天 8.0% 可参考" [ref=e385] [cursor=pointer]:
+            - cell "9" [ref=e386]:
+              - generic [ref=e387]: "9"
+            - cell "格洛克 18 | 时尚 略有磨损 Glock-18 格洛克 18 | 时尚 略有磨损 Glock-18 · 枪皮 · 略有磨损" [ref=e388]:
+              - generic [ref=e389]:
+                - generic [ref=e390]:
+                  - img "格洛克 18 | 时尚 略有磨损"
+                  - generic [ref=e391]: Glock-18
+                - generic [ref=e392]:
+                  - button "格洛克 18 | 时尚 略有磨损" [ref=e393]
+                  - generic [ref=e394]: Glock-18 · 枪皮 · 略有磨损
+            - cell "ECO ¥17.28" [ref=e395]:
+              - button "ECO ¥17.28" [ref=e396]:
+                - strong [ref=e397]: ECO
+                - generic [ref=e398]: ¥17.28
+            - cell "Steam ¥29.00" [ref=e399]:
+              - button "Steam ¥29.00" [ref=e400]:
+                - strong [ref=e401]: Steam
+                - generic [ref=e402]: ¥29.00
+            - cell "¥24.65 Steam 手续费后余额" [ref=e403]:
+              - strong [ref=e404]: ¥24.65
+              - generic [ref=e405]: Steam 手续费后余额
+            - cell "1.43x" [ref=e406]
+            - cell "62" [ref=e407]:
+              - generic [ref=e408]: "62"
+            - cell "1 到 3 天 260 / 7 天" [ref=e409]:
+              - strong [ref=e410]: 1 到 3 天
+              - generic [ref=e411]: 260 / 7 天
+            - cell "8.0%" [ref=e412]
+            - cell "可参考" [ref=e413]:
+              - generic [ref=e414]: 可参考
+          - row "10 M4A1-S | 毁灭者 久经沙场 M4A1-S M4A1-S | 毁灭者 久经沙场 M4A1-S · 枪皮 · 久经沙场 ECO ¥67.20 Steam ¥112.00 ¥95.20 Steam 手续费后余额 1.42x 59 1 到 3 天 250 / 7 天 9.0% 可参考" [ref=e415] [cursor=pointer]:
+            - cell "10" [ref=e416]:
+              - generic [ref=e417]: "10"
+            - cell "M4A1-S | 毁灭者 久经沙场 M4A1-S M4A1-S | 毁灭者 久经沙场 M4A1-S · 枪皮 · 久经沙场" [ref=e418]:
+              - generic [ref=e419]:
+                - generic [ref=e420]:
+                  - img "M4A1-S | 毁灭者 久经沙场"
+                  - generic [ref=e421]: M4A1-S
+                - generic [ref=e422]:
+                  - button "M4A1-S | 毁灭者 久经沙场" [ref=e423]
+                  - generic [ref=e424]: M4A1-S · 枪皮 · 久经沙场
+            - cell "ECO ¥67.20" [ref=e425]:
+              - button "ECO ¥67.20" [ref=e426]:
+                - strong [ref=e427]: ECO
+                - generic [ref=e428]: ¥67.20
+            - cell "Steam ¥112.00" [ref=e429]:
+              - button "Steam ¥112.00" [ref=e430]:
+                - strong [ref=e431]: Steam
+                - generic [ref=e432]: ¥112.00
+            - cell "¥95.20 Steam 手续费后余额" [ref=e433]:
+              - strong [ref=e434]: ¥95.20
+              - generic [ref=e435]: Steam 手续费后余额
+            - cell "1.42x" [ref=e436]
+            - cell "59" [ref=e437]:
+              - generic [ref=e438]: "59"
+            - cell "1 到 3 天 250 / 7 天" [ref=e439]:
+              - strong [ref=e440]: 1 到 3 天
+              - generic [ref=e441]: 250 / 7 天
+            - cell "9.0%" [ref=e442]
+            - cell "可参考" [ref=e443]:
+              - generic [ref=e444]: 可参考
+          - row "11 M4A4 | 龍王 久经沙场 M4A4 M4A4 | 龍王 久经沙场 M4A4 · 枪皮 · 久经沙场 ECO ¥82.56 Steam ¥142.00 ¥120.70 Steam 手续费后余额 1.46x 57 1 到 3 天 220 / 7 天 11.0% 较新" [ref=e445] [cursor=pointer]:
+            - cell "11" [ref=e446]:
+              - generic [ref=e447]: "11"
+            - cell "M4A4 | 龍王 久经沙场 M4A4 M4A4 | 龍王 久经沙场 M4A4 · 枪皮 · 久经沙场" [ref=e448]:
+              - generic [ref=e449]:
+                - generic [ref=e450]:
+                  - img "M4A4 | 龍王 久经沙场"
+                  - generic [ref=e451]: M4A4
+                - generic [ref=e452]:
+                  - button "M4A4 | 龍王 久经沙场" [ref=e453]
+                  - generic [ref=e454]: M4A4 · 枪皮 · 久经沙场
+            - cell "ECO ¥82.56" [ref=e455]:
+              - button "ECO ¥82.56" [ref=e456]:
+                - strong [ref=e457]: ECO
+                - generic [ref=e458]: ¥82.56
+            - cell "Steam ¥142.00" [ref=e459]:
+              - button "Steam ¥142.00" [ref=e460]:
+                - strong [ref=e461]: Steam
+                - generic [ref=e462]: ¥142.00
+            - cell "¥120.70 Steam 手续费后余额" [ref=e463]:
+              - strong [ref=e464]: ¥120.70
+              - generic [ref=e465]: Steam 手续费后余额
+            - cell "1.46x" [ref=e466]
+            - cell "57" [ref=e467]:
+              - generic [ref=e468]: "57"
+            - cell "1 到 3 天 220 / 7 天" [ref=e469]:
+              - strong [ref=e470]: 1 到 3 天
+              - generic [ref=e471]: 220 / 7 天
+            - cell "11.0%" [ref=e472]
+            - cell "较新" [ref=e473]:
+              - generic [ref=e474]: 较新
+          - row "12 AWP | 黑色魅影 久经沙场 AWP AWP | 黑色魅影 久经沙场 AWP · 枪皮 · 久经沙场 ECO ¥148.80 Steam ¥238.00 ¥202.30 Steam 手续费后余额 1.36x 53 1 到 3 天 190 / 7 天 9.0% 较新" [ref=e475] [cursor=pointer]:
+            - cell "12" [ref=e476]:
+              - generic [ref=e477]: "12"
+            - cell "AWP | 黑色魅影 久经沙场 AWP AWP | 黑色魅影 久经沙场 AWP · 枪皮 · 久经沙场" [ref=e478]:
+              - generic [ref=e479]:
+                - generic [ref=e480]:
+                  - img "AWP | 黑色魅影 久经沙场"
+                  - generic [ref=e481]: AWP
+                - generic [ref=e482]:
+                  - button "AWP | 黑色魅影 久经沙场" [ref=e483]
+                  - generic [ref=e484]: AWP · 枪皮 · 久经沙场
+            - cell "ECO ¥148.80" [ref=e485]:
+              - button "ECO ¥148.80" [ref=e486]:
+                - strong [ref=e487]: ECO
+                - generic [ref=e488]: ¥148.80
+            - cell "Steam ¥238.00" [ref=e489]:
+              - button "Steam ¥238.00" [ref=e490]:
+                - strong [ref=e491]: Steam
+                - generic [ref=e492]: ¥238.00
+            - cell "¥202.30 Steam 手续费后余额" [ref=e493]:
+              - strong [ref=e494]: ¥202.30
+              - generic [ref=e495]: Steam 手续费后余额
+            - cell "1.36x" [ref=e496]
+            - cell "53" [ref=e497]:
+              - generic [ref=e498]: "53"
+            - cell "1 到 3 天 190 / 7 天" [ref=e499]:
+              - strong [ref=e500]: 1 到 3 天
+              - generic [ref=e501]: 190 / 7 天
+            - cell "9.0%" [ref=e502]
+            - cell "较新" [ref=e503]:
+              - generic [ref=e504]: 较新
+          - row "13 AK-47 | 二西莫夫 久经沙场 AK-47 AK-47 | 二西莫夫 久经沙场 AK-47 · 枪皮 · 久经沙场 ECO ¥209.28 Steam ¥350.00 ¥297.50 Steam 手续费后余额 1.42x 52 1 到 3 天 165 / 7 天 11.0% 可参考" [ref=e505] [cursor=pointer]:
+            - cell "13" [ref=e506]:
+              - generic [ref=e507]: "13"
+            - cell "AK-47 | 二西莫夫 久经沙场 AK-47 AK-47 | 二西莫夫 久经沙场 AK-47 · 枪皮 · 久经沙场" [ref=e508]:
+              - generic [ref=e509]:
+                - generic [ref=e510]:
+                  - img "AK-47 | 二西莫夫 久经沙场"
+                  - generic [ref=e511]: AK-47
+                - generic [ref=e512]:
+                  - button "AK-47 | 二西莫夫 久经沙场" [ref=e513]
+                  - generic [ref=e514]: AK-47 · 枪皮 · 久经沙场
+            - cell "ECO ¥209.28" [ref=e515]:
+              - button "ECO ¥209.28" [ref=e516]:
+                - strong [ref=e517]: ECO
+                - generic [ref=e518]: ¥209.28
+            - cell "Steam ¥350.00" [ref=e519]:
+              - button "Steam ¥350.00" [ref=e520]:
+                - strong [ref=e521]: Steam
+                - generic [ref=e522]: ¥350.00
+            - cell "¥297.50 Steam 手续费后余额" [ref=e523]:
+              - strong [ref=e524]: ¥297.50
+              - generic [ref=e525]: Steam 手续费后余额
+            - cell "1.42x" [ref=e526]
+            - cell "52" [ref=e527]:
+              - generic [ref=e528]: "52"
+            - cell "1 到 3 天 165 / 7 天" [ref=e529]:
+              - strong [ref=e530]: 1 到 3 天
+              - generic [ref=e531]: 165 / 7 天
+            - cell "11.0%" [ref=e532]
+            - cell "可参考" [ref=e533]:
+              - generic [ref=e534]: 可参考
+          - row "14 沙漠之鹰 | 印花集 久经沙场 Desert Eagle 沙漠之鹰 | 印花集 久经沙场 Desert Eagle · 枪皮 · 久经沙场 ECO ¥235.20 Steam ¥385.00 ¥327.25 Steam 手续费后余额 1.39x 50 1 到 3 天 150 / 7 天 10.0% 较新" [ref=e535] [cursor=pointer]:
+            - cell "14" [ref=e536]:
+              - generic [ref=e537]: "14"
+            - cell "沙漠之鹰 | 印花集 久经沙场 Desert Eagle 沙漠之鹰 | 印花集 久经沙场 Desert Eagle · 枪皮 · 久经沙场" [ref=e538]:
+              - generic [ref=e539]:
+                - generic [ref=e540]:
+                  - img "沙漠之鹰 | 印花集 久经沙场"
+                  - generic [ref=e541]: Desert Eagle
+                - generic [ref=e542]:
+                  - button "沙漠之鹰 | 印花集 久经沙场" [ref=e543]
+                  - generic [ref=e544]: Desert Eagle · 枪皮 · 久经沙场
+            - cell "ECO ¥235.20" [ref=e545]:
+              - button "ECO ¥235.20" [ref=e546]:
+                - strong [ref=e547]: ECO
+                - generic [ref=e548]: ¥235.20
+            - cell "Steam ¥385.00" [ref=e549]:
+              - button "Steam ¥385.00" [ref=e550]:
+                - strong [ref=e551]: Steam
+                - generic [ref=e552]: ¥385.00
+            - cell "¥327.25 Steam 手续费后余额" [ref=e553]:
+              - strong [ref=e554]: ¥327.25
+              - generic [ref=e555]: Steam 手续费后余额
+            - cell "1.39x" [ref=e556]
+            - cell "50" [ref=e557]:
+              - generic [ref=e558]: "50"
+            - cell "1 到 3 天 150 / 7 天" [ref=e559]:
+              - strong [ref=e560]: 1 到 3 天
+              - generic [ref=e561]: 150 / 7 天
+            - cell "10.0%" [ref=e562]
+            - cell "较新" [ref=e563]:
+              - generic [ref=e564]: 较新
+          - row "15 AK-47 | 皇后 久经沙场 AK-47 AK-47 | 皇后 久经沙场 AK-47 · 枪皮 · 久经沙场 ECO ¥182.40 Steam ¥300.00 ¥255.00 Steam 手续费后余额 1.40x 47 1 到 3 天 135 / 7 天 12.0% 可参考" [ref=e565] [cursor=pointer]:
+            - cell "15" [ref=e566]:
+              - generic [ref=e567]: "15"
+            - cell "AK-47 | 皇后 久经沙场 AK-47 AK-47 | 皇后 久经沙场 AK-47 · 枪皮 · 久经沙场" [ref=e568]:
+              - generic [ref=e569]:
+                - generic [ref=e570]:
+                  - img "AK-47 | 皇后 久经沙场"
+                  - generic [ref=e571]: AK-47
+                - generic [ref=e572]:
+                  - button "AK-47 | 皇后 久经沙场" [ref=e573]
+                  - generic [ref=e574]: AK-47 · 枪皮 · 久经沙场
+            - cell "ECO ¥182.40" [ref=e575]:
+              - button "ECO ¥182.40" [ref=e576]:
+                - strong [ref=e577]: ECO
+                - generic [ref=e578]: ¥182.40
+            - cell "Steam ¥300.00" [ref=e579]:
+              - button "Steam ¥300.00" [ref=e580]:
+                - strong [ref=e581]: Steam
+                - generic [ref=e582]: ¥300.00
+            - cell "¥255.00 Steam 手续费后余额" [ref=e583]:
+              - strong [ref=e584]: ¥255.00
+              - generic [ref=e585]: Steam 手续费后余额
+            - cell "1.40x" [ref=e586]
+            - cell "47" [ref=e587]:
+              - generic [ref=e588]: "47"
+            - cell "1 到 3 天 135 / 7 天" [ref=e589]:
+              - strong [ref=e590]: 1 到 3 天
+              - generic [ref=e591]: 135 / 7 天
+            - cell "12.0%" [ref=e592]
+            - cell "可参考" [ref=e593]:
+              - generic [ref=e594]: 可参考
+          - row "16 AWP | 野火 久经沙场 AWP AWP | 野火 久经沙场 AWP · 枪皮 · 久经沙场 ECO ¥273.60 Steam ¥450.00 ¥382.50 Steam 手续费后余额 1.40x 41 3 到 7 天 112 / 7 天 13.0% 可参考" [ref=e595] [cursor=pointer]:
+            - cell "16" [ref=e596]:
+              - generic [ref=e597]: "16"
+            - cell "AWP | 野火 久经沙场 AWP AWP | 野火 久经沙场 AWP · 枪皮 · 久经沙场" [ref=e598]:
+              - generic [ref=e599]:
+                - generic [ref=e600]:
+                  - img "AWP | 野火 久经沙场"
+                  - generic [ref=e601]: AWP
+                - generic [ref=e602]:
+                  - button "AWP | 野火 久经沙场" [ref=e603]
+                  - generic [ref=e604]: AWP · 枪皮 · 久经沙场
+            - cell "ECO ¥273.60" [ref=e605]:
+              - button "ECO ¥273.60" [ref=e606]:
+                - strong [ref=e607]: ECO
+                - generic [ref=e608]: ¥273.60
+            - cell "Steam ¥450.00" [ref=e609]:
+              - button "Steam ¥450.00" [ref=e610]:
+                - strong [ref=e611]: Steam
+                - generic [ref=e612]: ¥450.00
+            - cell "¥382.50 Steam 手续费后余额" [ref=e613]:
+              - strong [ref=e614]: ¥382.50
+              - generic [ref=e615]: Steam 手续费后余额
+            - cell "1.40x" [ref=e616]
+            - cell "41" [ref=e617]:
+              - generic [ref=e618]: "41"
+            - cell "3 到 7 天 112 / 7 天" [ref=e619]:
+              - strong [ref=e620]: 3 到 7 天
+              - generic [ref=e621]: 112 / 7 天
+            - cell "13.0%" [ref=e622]
+            - cell "可参考" [ref=e623]:
+              - generic [ref=e624]: 可参考
+          - row "17 刺刀 | 多普勒 崭新出厂 Knife 刺刀 | 多普勒 崭新出厂 Knife · 刀具 · 崭新出厂 ECO ¥3456.00 Steam ¥5850.00 ¥4972.50 Steam 手续费后余额 1.44x 38 3 到 7 天 25 / 7 天 15.0% 可参考" [ref=e625] [cursor=pointer]:
+            - cell "17" [ref=e626]:
+              - generic [ref=e627]: "17"
+            - cell "刺刀 | 多普勒 崭新出厂 Knife 刺刀 | 多普勒 崭新出厂 Knife · 刀具 · 崭新出厂" [ref=e628]:
+              - generic [ref=e629]:
+                - generic [ref=e630]:
+                  - img "刺刀 | 多普勒 崭新出厂"
+                  - generic [ref=e631]: Knife
+                - generic [ref=e632]:
+                  - button "刺刀 | 多普勒 崭新出厂" [ref=e633]
+                  - generic [ref=e634]: Knife · 刀具 · 崭新出厂
+            - cell "ECO ¥3456.00" [ref=e635]:
+              - button "ECO ¥3456.00" [ref=e636]:
+                - strong [ref=e637]: ECO
+                - generic [ref=e638]: ¥3456.00
+            - cell "Steam ¥5850.00" [ref=e639]:
+              - button "Steam ¥5850.00" [ref=e640]:
+                - strong [ref=e641]: Steam
+                - generic [ref=e642]: ¥5850.00
+            - cell "¥4972.50 Steam 手续费后余额" [ref=e643]:
+              - strong [ref=e644]: ¥4972.50
+              - generic [ref=e645]: Steam 手续费后余额
+            - cell "1.44x" [ref=e646]
+            - cell "38" [ref=e647]:
+              - generic [ref=e648]: "38"
+            - cell "3 到 7 天 25 / 7 天" [ref=e649]:
+              - strong [ref=e650]: 3 到 7 天
+              - generic [ref=e651]: 25 / 7 天
+            - cell "15.0%" [ref=e652]
+            - cell "可参考" [ref=e653]:
+              - generic [ref=e654]: 可参考
+          - row "18 全息贴纸 | 示例高波动 Sticker 全息贴纸 | 示例高波动 Sticker · 贴纸 · 无磨损 ECO ¥105.60 Steam ¥210.00 ¥178.50 Steam 手续费后余额 1.69x 37 3 到 7 天 36 / 7 天 25.0% 需谨慎" [ref=e655] [cursor=pointer]:
+            - cell "18" [ref=e656]:
+              - generic [ref=e657]: "18"
+            - cell "全息贴纸 | 示例高波动 Sticker 全息贴纸 | 示例高波动 Sticker · 贴纸 · 无磨损" [ref=e658]:
+              - generic [ref=e659]:
+                - generic [ref=e660]:
+                  - img "全息贴纸 | 示例高波动"
+                  - generic [ref=e661]: Sticker
+                - generic [ref=e662]:
+                  - button "全息贴纸 | 示例高波动" [ref=e663]
+                  - generic [ref=e664]: Sticker · 贴纸 · 无磨损
+            - cell "ECO ¥105.60" [ref=e665]:
+              - button "ECO ¥105.60" [ref=e666]:
+                - strong [ref=e667]: ECO
+                - generic [ref=e668]: ¥105.60
+            - cell "Steam ¥210.00" [ref=e669]:
+              - button "Steam ¥210.00" [ref=e670]:
+                - strong [ref=e671]: Steam
+                - generic [ref=e672]: ¥210.00
+            - cell "¥178.50 Steam 手续费后余额" [ref=e673]:
+              - strong [ref=e674]: ¥178.50
+              - generic [ref=e675]: Steam 手续费后余额
+            - cell "1.69x" [ref=e676]
+            - cell "37" [ref=e677]:
+              - generic [ref=e678]: "37"
+            - cell "3 到 7 天 36 / 7 天" [ref=e679]:
+              - strong [ref=e680]: 3 到 7 天
+              - generic [ref=e681]: 36 / 7 天
+            - cell "25.0%" [ref=e682]
+            - cell "需谨慎" [ref=e683]:
+              - generic [ref=e684]: 需谨慎
+          - row "19 爪子刀 | 渐变之色 略有磨损 Knife 爪子刀 | 渐变之色 略有磨损 Knife · 刀具 · 略有磨损 ECO ¥9408.00 Steam ¥16800.00 ¥14280.00 Steam 手续费后余额 1.52x 36 7 天以上 9 / 7 天 19.0% 需谨慎" [ref=e685] [cursor=pointer]:
+            - cell "19" [ref=e686]:
+              - generic [ref=e687]: "19"
+            - cell "爪子刀 | 渐变之色 略有磨损 Knife 爪子刀 | 渐变之色 略有磨损 Knife · 刀具 · 略有磨损" [ref=e688]:
+              - generic [ref=e689]:
+                - generic [ref=e690]:
+                  - img "爪子刀 | 渐变之色 略有磨损"
+                  - generic [ref=e691]: Knife
+                - generic [ref=e692]:
+                  - button "爪子刀 | 渐变之色 略有磨损" [ref=e693]
+                  - generic [ref=e694]: Knife · 刀具 · 略有磨损
+            - cell "ECO ¥9408.00" [ref=e695]:
+              - button "ECO ¥9408.00" [ref=e696]:
+                - strong [ref=e697]: ECO
+                - generic [ref=e698]: ¥9408.00
+            - cell "Steam ¥16800.00" [ref=e699]:
+              - button "Steam ¥16800.00" [ref=e700]:
+                - strong [ref=e701]: Steam
+                - generic [ref=e702]: ¥16800.00
+            - cell "¥14280.00 Steam 手续费后余额" [ref=e703]:
+              - strong [ref=e704]: ¥14280.00
+              - generic [ref=e705]: Steam 手续费后余额
+            - cell "1.52x" [ref=e706]
+            - cell "36" [ref=e707]:
+              - generic [ref=e708]: "36"
+            - cell "7 天以上 9 / 7 天" [ref=e709]:
+              - strong [ref=e710]: 7 天以上
+              - generic [ref=e711]: 9 / 7 天
+            - cell "19.0%" [ref=e712]
+            - cell "需谨慎" [ref=e713]:
+              - generic [ref=e714]: 需谨慎
+          - row "20 运动手套 | 欧米伽 久经沙场 Gloves 运动手套 | 欧米伽 久经沙场 Gloves · 手套 · 久经沙场 ECO ¥4032.00 Steam ¥6900.00 ¥5865.00 Steam 手续费后余额 1.45x 36 7 天以上 18 / 7 天 17.0% 需谨慎" [ref=e715] [cursor=pointer]:
+            - cell "20" [ref=e716]:
+              - generic [ref=e717]: "20"
+            - cell "运动手套 | 欧米伽 久经沙场 Gloves 运动手套 | 欧米伽 久经沙场 Gloves · 手套 · 久经沙场" [ref=e718]:
+              - generic [ref=e719]:
+                - generic [ref=e720]:
+                  - img "运动手套 | 欧米伽 久经沙场"
+                  - generic [ref=e721]: Gloves
+                - generic [ref=e722]:
+                  - button "运动手套 | 欧米伽 久经沙场" [ref=e723]
+                  - generic [ref=e724]: Gloves · 手套 · 久经沙场
+            - cell "ECO ¥4032.00" [ref=e725]:
+              - button "ECO ¥4032.00" [ref=e726]:
+                - strong [ref=e727]: ECO
+                - generic [ref=e728]: ¥4032.00
+            - cell "Steam ¥6900.00" [ref=e729]:
+              - button "Steam ¥6900.00" [ref=e730]:
+                - strong [ref=e731]: Steam
+                - generic [ref=e732]: ¥6900.00
+            - cell "¥5865.00 Steam 手续费后余额" [ref=e733]:
+              - strong [ref=e734]: ¥5865.00
+              - generic [ref=e735]: Steam 手续费后余额
+            - cell "1.45x" [ref=e736]
+            - cell "36" [ref=e737]:
+              - generic [ref=e738]: "36"
+            - cell "7 天以上 18 / 7 天" [ref=e739]:
+              - strong [ref=e740]: 7 天以上
+              - generic [ref=e741]: 18 / 7 天
+            - cell "17.0%" [ref=e742]
+            - cell "需谨慎" [ref=e743]:
+              - generic [ref=e744]: 需谨慎
+    - generic [ref=e745]:
+      - strong [ref=e746]: 数据说明
+      - paragraph [ref=e747]: 当前为模拟数据，用于验证搜索、排序、权重和交易路径。真实价格会受到市场波动、 成交量、手续费、平台规则和数据更新时间影响，结果仅作估算辅助。
+  - button "计算器" [ref=e749] [cursor=pointer]

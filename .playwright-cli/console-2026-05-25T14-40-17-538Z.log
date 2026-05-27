@@ -1,0 +1,27 @@
+[      71ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:20100
+[     127ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[ 1344002ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[ 1344093ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:20100
+[ 2106951ms] ReferenceError: ItemThumb is not defined
+    at MarketRow (http://127.0.0.1:5173/src/App.tsx?t=1779722124412:635:32)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:18507:20)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:5652:24)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:7473:21)
+    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:8523:20)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:995:72)
+    at performUnitOfWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:12559:98)
+    at workLoopSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:12422:43)
+    at renderRootSync (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:12406:13)
+    at performWorkOnRoot (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:11825:37)
+[ 2106951ms] [WARNING] %s
+
+%s
+ An error occurred in the <MarketRow> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:6963
+[ 2119621ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858742/256fx192f:0
+[ 2119628ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/4694499753/256fx192f:0
+[ 2119641ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/4694499754/256fx192f:0
+[ 2120380ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/5890214749/256fx192f:0
+[ 2175235ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858740/256fx192f:0
+[ 2175433ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858747/256fx192f:0
+[ 2175434ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/310776934/256fx192f:0

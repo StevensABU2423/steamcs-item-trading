@@ -1,0 +1,40 @@
+[      69ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:20100
+[     116ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[ 9197876ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5173/@vite/client:963
+[ 9198048ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:20100
+[15344017ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/src/lib/calculations.ts?t=1779615045021:0
+[15344018ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[15383401ms] TypeError: Cannot read properties of undefined (reading 'map')
+    at getBestBuyPrice (http://127.0.0.1:5173/src/lib/calculations.ts?t=1779615084394:62:42)
+    at getItemTopUpMultiplier (http://127.0.0.1:5173/src/lib/calculations.ts?t=1779615084394:76:39)
+    at http://127.0.0.1:5173/src/App.tsx?t=1779615084394:72:17
+    at Array.sort (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx?t=1779615084394:71:28
+    at updateMemo (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:6543:21)
+    at Object.useMemo (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:18967:20)
+    at exports.useMemo (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-2ENYTC5W.js?v=cfb9ae79:948:36)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1779615084394:70:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:18507:20)
+[15383401ms] [WARNING] %s
+
+%s
+ An error occurred in the <App> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:6963
+[15389941ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/src/data/items.ts?t=1779615090959:0
+[15389941ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881
+[15505866ms] ReferenceError: getSortValue is not defined
+    at http://127.0.0.1:5173/src/App.tsx?t=1779615206836:100:48
+    at Array.sort (<anonymous>)
+    at http://127.0.0.1:5173/src/App.tsx?t=1779615206836:100:8
+    at mountMemo (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:6525:25)
+    at Object.useMemo (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:18707:20)
+    at exports.useMemo (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-2ENYTC5W.js?v=cfb9ae79:948:36)
+    at App (http://127.0.0.1:5173/src/App.tsx?t=1779615206836:87:25)
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:18507:20)
+    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:5652:24)
+    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:7473:21)
+[15505866ms] [WARNING] %s
+
+%s
+ An error occurred in the <App> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=5e684d3c:6963

@@ -1,0 +1,20 @@
+[      72ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=f1ad9030:20100
+[     134ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/favicon.ico:0
+[    4474ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/4694499753/256fx192f:0
+[    4475ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858742/256fx192f:0
+[    4475ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/4694499754/256fx192f:0
+[    4477ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858740/256fx192f:0
+[    8642ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/310776934/256fx192f:0
+[    8642ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/1761858747/256fx192f:0
+[    8642ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://community.steamstatic.com/economy/image/class/730/5890214749/256fx192f:0
+[   76847ms] [ERROR] [vite] ReferenceError: createItemImage is not defined
+    at createVariant (http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:150:15)
+    at http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:180:28
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:179:25
+    at Array.map (<anonymous>)
+    at createVariantGroups (http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:177:16)
+    at createItem (http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:199:25)
+    at Array.map (<anonymous>)
+    at http://127.0.0.1:5173/src/data/items.ts?t=1779722322833:292:38 @ http://127.0.0.1:5173/@vite/client:881
+[   76847ms] [ERROR] [vite] Failed to reload /src/App.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://127.0.0.1:5173/@vite/client:881

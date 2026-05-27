@@ -1,0 +1,716 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Steam Balance Value Analyzer
+      - heading "Steam 余额与饰品性价比分析" [level=1] [ref=e7]
+    - navigation "主导航" [ref=e8]:
+      - link "阶段 1" [ref=e9] [cursor=pointer]:
+        - /url: "#phase-one"
+      - link "阶段 2" [ref=e10] [cursor=pointer]:
+        - /url: "#phase-two"
+      - link "回收分析" [ref=e11] [cursor=pointer]:
+        - /url: "#cashout"
+      - link "余额放大" [ref=e12] [cursor=pointer]:
+        - /url: "#topup"
+      - link "饰品榜单" [ref=e13] [cursor=pointer]:
+        - /url: "#ranking"
+      - link "数据说明" [ref=e14] [cursor=pointer]:
+        - /url: "#data-note"
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: 双向估算工具
+      - heading "同时分析 Steam 余额回收率与人民币充值放大率。" [level=2] [ref=e18]
+      - paragraph [ref=e19]: 第一版先用模拟数据帮你理解计算逻辑：什么时候适合把 Steam 余额回收成人民币，什么时候适合用人民币买饰品再卖到 Steam。
+    - generic "核心指标" [ref=e20]:
+      - article [ref=e21]:
+        - generic [ref=e22]: 最高放大率
+        - strong [ref=e23]: 1.69x
+        - paragraph [ref=e24]: 全息贴纸 | 示例高波动
+      - article [ref=e25]:
+        - generic [ref=e26]: 最高回收率
+        - strong [ref=e27]: 78.8%
+        - paragraph [ref=e28]: 反冲武器箱
+      - article [ref=e29]:
+        - generic [ref=e30]: 低风险示例
+        - strong [ref=e31]: 6 个
+        - paragraph [ref=e32]: 适合新手优先研究
+      - article [ref=e33]:
+        - generic [ref=e34]: 数据状态
+        - strong [ref=e35]: 模拟
+        - paragraph [ref=e36]: 暂未接入真实接口
+  - generic [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - paragraph [ref=e40]: Phase 1 Design
+        - heading "阶段 1：文档与模型设计成果" [level=2] [ref=e41]
+      - paragraph [ref=e42]: 已完成设计稿
+    - generic [ref=e43]:
+      - article [ref=e44]:
+        - text: 核心升级
+        - strong [ref=e45]: 从榜单工具到个性化分析系统
+        - paragraph [ref=e46]: 下一版不再只展示低、中、高风险，而是把收益、时间、流动性、 稳定性、数据可信度拆成可解释指标，并允许用户调整权重。
+      - article [ref=e47]:
+        - text: 界面方向
+        - strong [ref=e48]: 专业、高级、清晰、清爽
+        - paragraph [ref=e49]: 界面会以数据表格、指标卡片、权重模型和风险拆解为主， 使用克制配色和明确层级，避免娱乐网站式的杂乱感。
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - heading "指标体系" [level=3] [ref=e52]
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - strong [ref=e55]: 收益
+            - text: 放大倍率、回收率、手续费后到手
+          - generic [ref=e56]:
+            - strong [ref=e57]: 流动性
+            - text: 24 小时、7 天、30 天成交量和预计成交时间
+          - generic [ref=e58]:
+            - strong [ref=e59]: 稳定性
+            - text: 价格波动、买卖价差、异常价格风险
+          - generic [ref=e60]:
+            - strong [ref=e61]: 数据质量
+            - text: 来源可信度、更新时间、模拟数据标识
+      - generic [ref=e62]:
+        - heading "默认权重模型" [level=3] [ref=e63]
+        - generic [ref=e64]:
+          - article [ref=e65]:
+            - strong [ref=e66]: 稳健模型
+            - text: 成交速度、低波动、数据可信度
+            - generic [ref=e67]: 流动性 25% / 稳定性 20% / 收益 5%
+          - article [ref=e68]:
+            - strong [ref=e69]: 均衡模型
+            - text: 收益和风险同时考虑
+            - generic [ref=e70]: 收益 25% / 流动性 20% / 稳定性 15%
+          - article [ref=e71]:
+            - strong [ref=e72]: 激进模型
+            - text: 更重视余额放大倍数
+            - generic [ref=e73]: 收益 45% / 价差稳定 15% / 流动性 10%
+      - generic [ref=e74]:
+        - heading "下一版页面流程" [level=3] [ref=e75]
+        - list [ref=e76]:
+          - listitem [ref=e77]: 选择目标：人民币到 Steam 余额，或 Steam 余额到人民币
+          - listitem [ref=e78]: 输入预算、等待时间和偏好模型
+          - listitem [ref=e79]: 调整权重，生成综合评分
+          - listitem [ref=e80]: 搜索、筛选、排序更多 CS 饰品
+          - listitem [ref=e81]: 查看详情页的收益、风险和数据来源拆解
+    - generic "阶段 1 优化对比" [ref=e82]:
+      - article [ref=e83]:
+        - text: 主观标签
+        - strong [ref=e84]: 多因素评分
+        - paragraph [ref=e85]: 风险不再只写低中高，而是拆成流动性、波动、价差、数据质量。
+      - article [ref=e86]:
+        - text: 少量推荐
+        - strong [ref=e87]: 大规模搜索
+        - paragraph [ref=e88]: 推荐结果设计为默认 50 个，并为全量 CS 饰品搜索做准备。
+      - article [ref=e89]:
+        - text: 固定排序
+        - strong [ref=e90]: 可调权重
+        - paragraph [ref=e91]: 用户可以选择稳健、均衡、激进，也可以自定义权重。
+      - article [ref=e92]:
+        - text: 简单工具
+        - strong [ref=e93]: 专业分析
+        - paragraph [ref=e94]: 页面结构升级为目标选择、权重设置、搜索排序、详情拆解。
+  - generic [ref=e95]:
+    - generic [ref=e96]:
+      - generic [ref=e97]:
+        - paragraph [ref=e98]: Phase 2 Prototype
+        - heading "可操作的多因素推荐工作台" [level=2] [ref=e99]
+      - paragraph [ref=e100]: 模拟数据 · 多平台参考
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "目标选择" [level=3] [ref=e103]
+        - group "目标选择" [ref=e104]:
+          - button "人民币到 Steam" [ref=e105] [cursor=pointer]
+          - button "Steam 到人民币" [ref=e106] [cursor=pointer]
+        - paragraph [ref=e107]: 当前排序会根据目标切换收益指标：放大倍率或回收率。
+      - generic [ref=e108]:
+        - heading "权重模型" [level=3] [ref=e109]
+        - group "权重模型" [ref=e110]:
+          - button "稳健" [ref=e111] [cursor=pointer]
+          - button "均衡" [ref=e112] [cursor=pointer]
+          - button "激进" [ref=e113] [cursor=pointer]
+          - button "自定义" [ref=e114] [cursor=pointer]
+        - paragraph [ref=e115]: 当前权重总和：100%
+      - generic [ref=e116]:
+        - heading "搜索与排序" [level=3] [ref=e117]
+        - generic [ref=e118]:
+          - textbox "搜索饰品" [ref=e119]:
+            - /placeholder: 搜索 AK、AWP、箱子、贴纸、高成交...
+          - combobox "排序方式" [ref=e120]:
+            - option "综合评分" [selected]
+            - option "放大率"
+            - option "回收率"
+            - option "7 天成交量"
+            - option "7 天波动"
+            - option "更新时间"
+        - paragraph [ref=e121]: 已展示 20 / 20 条模拟结果。
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]: 收益
+        - slider "收益 25%" [disabled] [ref=e125]: "25"
+        - strong [ref=e126]: 25%
+      - generic [ref=e127]:
+        - generic [ref=e128]: 流动性
+        - slider "流动性 20%" [disabled] [ref=e129]: "20"
+        - strong [ref=e130]: 20%
+      - generic [ref=e131]:
+        - generic [ref=e132]: 稳定性
+        - slider "稳定性 15%" [disabled] [ref=e133]: "15"
+        - strong [ref=e134]: 15%
+      - generic [ref=e135]:
+        - generic [ref=e136]: 价差健康
+        - slider "价差健康 15%" [disabled] [ref=e137]: "15"
+        - strong [ref=e138]: 15%
+      - generic [ref=e139]:
+        - generic [ref=e140]: 数据质量
+        - slider "数据质量 10%" [disabled] [ref=e141]: "10"
+        - strong [ref=e142]: 10%
+      - generic [ref=e143]:
+        - generic [ref=e144]: 手续费健康
+        - slider "手续费健康 10%" [disabled] [ref=e145]: "10"
+        - strong [ref=e146]: 10%
+      - generic [ref=e147]:
+        - generic [ref=e148]: 预算适配
+        - slider "预算适配 5%" [disabled] [ref=e149]: "5"
+        - strong [ref=e150]: 5%
+    - table [ref=e152]:
+      - rowgroup [ref=e153]:
+        - row "评分 饰品 最佳买入 最佳回收 放大率 回收率 成交时间 7 天成交 波动 来源" [ref=e154]:
+          - columnheader "评分" [ref=e155]
+          - columnheader "饰品" [ref=e156]
+          - columnheader "最佳买入" [ref=e157]
+          - columnheader "最佳回收" [ref=e158]
+          - columnheader "放大率" [ref=e159]
+          - columnheader "回收率" [ref=e160]
+          - columnheader "成交时间" [ref=e161]
+          - columnheader "7 天成交" [ref=e162]
+          - columnheader "波动" [ref=e163]
+          - columnheader "来源" [ref=e164]
+      - rowgroup [ref=e165]:
+        - row "77 USP-S | 通往地狱 门票 久经沙场 USP-S · 枪皮 · 低价 ECO ¥11.52 BUFF ¥13.84 1.48x 69.2% 24 小时内 740 5.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e166] [cursor=pointer]:
+          - cell "77" [ref=e167]:
+            - generic [ref=e168]: "77"
+          - cell "USP-S | 通往地狱 门票 久经沙场 USP-S · 枪皮 · 低价" [ref=e169]:
+            - strong [ref=e170]: USP-S | 通往地狱 门票 久经沙场
+            - generic [ref=e171]: USP-S · 枪皮 · 低价
+          - cell "ECO ¥11.52" [ref=e172]
+          - cell "BUFF ¥13.84" [ref=e173]
+          - cell "1.48x" [ref=e174]
+          - cell "69.2%" [ref=e175]
+          - cell "24 小时内" [ref=e176]
+          - cell "740" [ref=e177]
+          - cell "5.0%" [ref=e178]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e179]:
+            - generic [ref=e180]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "74 AK-47 | 深板岩 久经沙场 AK-47 · 枪皮 · 低价 ECO ¥23.04 BUFF ¥27.66 1.33x 76.8% 24 小时内 900 4.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e181] [cursor=pointer]:
+          - cell "74" [ref=e182]:
+            - generic [ref=e183]: "74"
+          - cell "AK-47 | 深板岩 久经沙场 AK-47 · 枪皮 · 低价" [ref=e184]:
+            - strong [ref=e185]: AK-47 | 深板岩 久经沙场
+            - generic [ref=e186]: AK-47 · 枪皮 · 低价
+          - cell "ECO ¥23.04" [ref=e187]
+          - cell "BUFF ¥27.66" [ref=e188]
+          - cell "1.33x" [ref=e189]
+          - cell "76.8%" [ref=e190]
+          - cell "24 小时内" [ref=e191]
+          - cell "900" [ref=e192]
+          - cell "4.0%" [ref=e193]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e194]:
+            - generic [ref=e195]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "73 反冲武器箱 Case · 箱子 · 低价 ECO ¥2.69 BUFF ¥3.23 1.29x 78.8% 24 小时内 3100 6.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e196] [cursor=pointer]:
+          - cell "73" [ref=e197]:
+            - generic [ref=e198]: "73"
+          - cell "反冲武器箱 Case · 箱子 · 低价" [ref=e199]:
+            - strong [ref=e200]: 反冲武器箱
+            - generic [ref=e201]: Case · 箱子 · 低价
+          - cell "ECO ¥2.69" [ref=e202]
+          - cell "BUFF ¥3.23" [ref=e203]
+          - cell "1.29x" [ref=e204]
+          - cell "78.8%" [ref=e205]
+          - cell "24 小时内" [ref=e206]
+          - cell "3100" [ref=e207]
+          - cell "6.0%" [ref=e208]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e209]:
+            - generic [ref=e210]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "73 梦魇武器箱 Case · 箱子 · 低价 ECO ¥4.42 BUFF ¥5.31 1.33x 77.0% 24 小时内 2700 7.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e211] [cursor=pointer]:
+          - cell "73" [ref=e212]:
+            - generic [ref=e213]: "73"
+          - cell "梦魇武器箱 Case · 箱子 · 低价" [ref=e214]:
+            - strong [ref=e215]: 梦魇武器箱
+            - generic [ref=e216]: Case · 箱子 · 低价
+          - cell "ECO ¥4.42" [ref=e217]
+          - cell "BUFF ¥5.31" [ref=e218]
+          - cell "1.33x" [ref=e219]
+          - cell "77.0%" [ref=e220]
+          - cell "24 小时内" [ref=e221]
+          - cell "2700" [ref=e222]
+          - cell "7.0%" [ref=e223]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e224]:
+            - generic [ref=e225]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "73 贴纸 | 挑战者 Sticker · 贴纸 · 低价 ECO ¥1.54 BUFF ¥1.85 1.55x 66.1% 24 小时内 1300 12.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e226] [cursor=pointer]:
+          - cell "73" [ref=e227]:
+            - generic [ref=e228]: "73"
+          - cell "贴纸 | 挑战者 Sticker · 贴纸 · 低价" [ref=e229]:
+            - strong [ref=e230]: 贴纸 | 挑战者
+            - generic [ref=e231]: Sticker · 贴纸 · 低价
+          - cell "ECO ¥1.54" [ref=e232]
+          - cell "BUFF ¥1.85" [ref=e233]
+          - cell "1.55x" [ref=e234]
+          - cell "66.1%" [ref=e235]
+          - cell "24 小时内" [ref=e236]
+          - cell "1300" [ref=e237]
+          - cell "12.0%" [ref=e238]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e239]:
+            - generic [ref=e240]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "72 AK-47 | 红线 略有磨损 AK-47 · 枪皮 · 中价 ECO ¥74.88 BUFF ¥89.67 1.43x 71.2% 24 小时内 315 8.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e241] [cursor=pointer]:
+          - cell "72" [ref=e242]:
+            - generic [ref=e243]: "72"
+          - cell "AK-47 | 红线 略有磨损 AK-47 · 枪皮 · 中价" [ref=e244]:
+            - strong [ref=e245]: AK-47 | 红线 略有磨损
+            - generic [ref=e246]: AK-47 · 枪皮 · 中价
+          - cell "ECO ¥74.88" [ref=e247]
+          - cell "BUFF ¥89.67" [ref=e248]
+          - cell "1.43x" [ref=e249]
+          - cell "71.2%" [ref=e250]
+          - cell "24 小时内" [ref=e251]
+          - cell "315" [ref=e252]
+          - cell "8.0%" [ref=e253]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e254]:
+            - generic [ref=e255]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "72 AWP | 巨虫传说 略有磨损 AWP · 枪皮 · 低价 ECO ¥27.84 BUFF ¥33.41 1.37x 74.2% 24 小时内 488 7.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e256] [cursor=pointer]:
+          - cell "72" [ref=e257]:
+            - generic [ref=e258]: "72"
+          - cell "AWP | 巨虫传说 略有磨损 AWP · 枪皮 · 低价" [ref=e259]:
+            - strong [ref=e260]: AWP | 巨虫传说 略有磨损
+            - generic [ref=e261]: AWP · 枪皮 · 低价
+          - cell "ECO ¥27.84" [ref=e262]
+          - cell "BUFF ¥33.41" [ref=e263]
+          - cell "1.37x" [ref=e264]
+          - cell "74.2%" [ref=e265]
+          - cell "24 小时内" [ref=e266]
+          - cell "488" [ref=e267]
+          - cell "7.0%" [ref=e268]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e269]:
+            - generic [ref=e270]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "69 M4A1-S | 噩梦 久经沙场 M4A1-S · 枪皮 · 中价 ECO ¥52.80 BUFF ¥63.29 1.43x 71.1% 1 到 3 天 350 9.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e271] [cursor=pointer]:
+          - cell "69" [ref=e272]:
+            - generic [ref=e273]: "69"
+          - cell "M4A1-S | 噩梦 久经沙场 M4A1-S · 枪皮 · 中价" [ref=e274]:
+            - strong [ref=e275]: M4A1-S | 噩梦 久经沙场
+            - generic [ref=e276]: M4A1-S · 枪皮 · 中价
+          - cell "ECO ¥52.80" [ref=e277]
+          - cell "BUFF ¥63.29" [ref=e278]
+          - cell "1.43x" [ref=e279]
+          - cell "71.1%" [ref=e280]
+          - cell "1 到 3 天" [ref=e281]
+          - cell "350" [ref=e282]
+          - cell "9.0%" [ref=e283]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e284]:
+            - generic [ref=e285]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "66 格洛克 18 | 时尚 略有磨损 Glock-18 · 枪皮 · 低价 ECO ¥17.28 BUFF ¥20.75 1.43x 71.6% 1 到 3 天 260 8.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e286] [cursor=pointer]:
+          - cell "66" [ref=e287]:
+            - generic [ref=e288]: "66"
+          - cell "格洛克 18 | 时尚 略有磨损 Glock-18 · 枪皮 · 低价" [ref=e289]:
+            - strong [ref=e290]: 格洛克 18 | 时尚 略有磨损
+            - generic [ref=e291]: Glock-18 · 枪皮 · 低价
+          - cell "ECO ¥17.28" [ref=e292]
+          - cell "BUFF ¥20.75" [ref=e293]
+          - cell "1.43x" [ref=e294]
+          - cell "71.6%" [ref=e295]
+          - cell "1 到 3 天" [ref=e296]
+          - cell "260" [ref=e297]
+          - cell "8.0%" [ref=e298]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e299]:
+            - generic [ref=e300]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "63 M4A1-S | 毁灭者 久经沙场 M4A1-S · 枪皮 · 中价 ECO ¥67.20 BUFF ¥80.50 1.42x 71.9% 1 到 3 天 250 9.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e301] [cursor=pointer]:
+          - cell "63" [ref=e302]:
+            - generic [ref=e303]: "63"
+          - cell "M4A1-S | 毁灭者 久经沙场 M4A1-S · 枪皮 · 中价" [ref=e304]:
+            - strong [ref=e305]: M4A1-S | 毁灭者 久经沙场
+            - generic [ref=e306]: M4A1-S · 枪皮 · 中价
+          - cell "ECO ¥67.20" [ref=e307]
+          - cell "BUFF ¥80.50" [ref=e308]
+          - cell "1.42x" [ref=e309]
+          - cell "71.9%" [ref=e310]
+          - cell "1 到 3 天" [ref=e311]
+          - cell "250" [ref=e312]
+          - cell "9.0%" [ref=e313]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e314]:
+            - generic [ref=e315]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "62 M4A4 | 龍王 久经沙场 M4A4 · 枪皮 · 中价 ECO ¥82.56 BUFF ¥98.83 1.46x 69.6% 1 到 3 天 220 11.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e316] [cursor=pointer]:
+          - cell "62" [ref=e317]:
+            - generic [ref=e318]: "62"
+          - cell "M4A4 | 龍王 久经沙场 M4A4 · 枪皮 · 中价" [ref=e319]:
+            - strong [ref=e320]: M4A4 | 龍王 久经沙场
+            - generic [ref=e321]: M4A4 · 枪皮 · 中价
+          - cell "ECO ¥82.56" [ref=e322]
+          - cell "BUFF ¥98.83" [ref=e323]
+          - cell "1.46x" [ref=e324]
+          - cell "69.6%" [ref=e325]
+          - cell "1 到 3 天" [ref=e326]
+          - cell "220" [ref=e327]
+          - cell "11.0%" [ref=e328]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e329]:
+            - generic [ref=e330]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "59 AWP | 黑色魅影 久经沙场 AWP · 枪皮 · 中价 ECO ¥148.80 BUFF ¥177.57 1.36x 74.6% 1 到 3 天 190 9.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e331] [cursor=pointer]:
+          - cell "59" [ref=e332]:
+            - generic [ref=e333]: "59"
+          - cell "AWP | 黑色魅影 久经沙场 AWP · 枪皮 · 中价" [ref=e334]:
+            - strong [ref=e335]: AWP | 黑色魅影 久经沙场
+            - generic [ref=e336]: AWP · 枪皮 · 中价
+          - cell "ECO ¥148.80" [ref=e337]
+          - cell "BUFF ¥177.57" [ref=e338]
+          - cell "1.36x" [ref=e339]
+          - cell "74.6%" [ref=e340]
+          - cell "1 到 3 天" [ref=e341]
+          - cell "190" [ref=e342]
+          - cell "9.0%" [ref=e343]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e344]:
+            - generic [ref=e345]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "55 AK-47 | 二西莫夫 久经沙场 AK-47 · 枪皮 · 中价 ECO ¥209.28 BUFF ¥249.04 1.42x 71.2% 1 到 3 天 165 11.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e346] [cursor=pointer]:
+          - cell "55" [ref=e347]:
+            - generic [ref=e348]: "55"
+          - cell "AK-47 | 二西莫夫 久经沙场 AK-47 · 枪皮 · 中价" [ref=e349]:
+            - strong [ref=e350]: AK-47 | 二西莫夫 久经沙场
+            - generic [ref=e351]: AK-47 · 枪皮 · 中价
+          - cell "ECO ¥209.28" [ref=e352]
+          - cell "BUFF ¥249.04" [ref=e353]
+          - cell "1.42x" [ref=e354]
+          - cell "71.2%" [ref=e355]
+          - cell "1 到 3 天" [ref=e356]
+          - cell "165" [ref=e357]
+          - cell "11.0%" [ref=e358]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e359]:
+            - generic [ref=e360]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "55 沙漠之鹰 | 印花集 久经沙场 Desert Eagle · 枪皮 · 中价 ECO ¥235.20 BUFF ¥279.54 1.39x 72.6% 1 到 3 天 150 10.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e361] [cursor=pointer]:
+          - cell "55" [ref=e362]:
+            - generic [ref=e363]: "55"
+          - cell "沙漠之鹰 | 印花集 久经沙场 Desert Eagle · 枪皮 · 中价" [ref=e364]:
+            - strong [ref=e365]: 沙漠之鹰 | 印花集 久经沙场
+            - generic [ref=e366]: Desert Eagle · 枪皮 · 中价
+          - cell "ECO ¥235.20" [ref=e367]
+          - cell "BUFF ¥279.54" [ref=e368]
+          - cell "1.39x" [ref=e369]
+          - cell "72.6%" [ref=e370]
+          - cell "1 到 3 天" [ref=e371]
+          - cell "150" [ref=e372]
+          - cell "10.0%" [ref=e373]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e374]:
+            - generic [ref=e375]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "51 AK-47 | 皇后 久经沙场 AK-47 · 枪皮 · 中价 ECO ¥182.40 BUFF ¥217.32 1.40x 72.4% 1 到 3 天 135 12.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e376] [cursor=pointer]:
+          - cell "51" [ref=e377]:
+            - generic [ref=e378]: "51"
+          - cell "AK-47 | 皇后 久经沙场 AK-47 · 枪皮 · 中价" [ref=e379]:
+            - strong [ref=e380]: AK-47 | 皇后 久经沙场
+            - generic [ref=e381]: AK-47 · 枪皮 · 中价
+          - cell "ECO ¥182.40" [ref=e382]
+          - cell "BUFF ¥217.32" [ref=e383]
+          - cell "1.40x" [ref=e384]
+          - cell "72.4%" [ref=e385]
+          - cell "1 到 3 天" [ref=e386]
+          - cell "135" [ref=e387]
+          - cell "12.0%" [ref=e388]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e389]:
+            - generic [ref=e390]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "46 AWP | 野火 久经沙场 AWP · 枪皮 · 中价 ECO ¥273.60 BUFF ¥324.59 1.40x 72.1% 3 到 7 天 112 13.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e391] [cursor=pointer]:
+          - cell "46" [ref=e392]:
+            - generic [ref=e393]: "46"
+          - cell "AWP | 野火 久经沙场 AWP · 枪皮 · 中价" [ref=e394]:
+            - strong [ref=e395]: AWP | 野火 久经沙场
+            - generic [ref=e396]: AWP · 枪皮 · 中价
+          - cell "ECO ¥273.60" [ref=e397]
+          - cell "BUFF ¥324.59" [ref=e398]
+          - cell "1.40x" [ref=e399]
+          - cell "72.1%" [ref=e400]
+          - cell "3 到 7 天" [ref=e401]
+          - cell "112" [ref=e402]
+          - cell "13.0%" [ref=e403]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e404]:
+            - generic [ref=e405]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "41 刺刀 | 多普勒 崭新出厂 Knife · 刀具 · 高价 ECO ¥3456.00 BUFF ¥3856.32 1.44x 65.9% 3 到 7 天 25 15.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e406] [cursor=pointer]:
+          - cell "41" [ref=e407]:
+            - generic [ref=e408]: "41"
+          - cell "刺刀 | 多普勒 崭新出厂 Knife · 刀具 · 高价" [ref=e409]:
+            - strong [ref=e410]: 刺刀 | 多普勒 崭新出厂
+            - generic [ref=e411]: Knife · 刀具 · 高价
+          - cell "ECO ¥3456.00" [ref=e412]
+          - cell "BUFF ¥3856.32" [ref=e413]
+          - cell "1.44x" [ref=e414]
+          - cell "65.9%" [ref=e415]
+          - cell "3 到 7 天" [ref=e416]
+          - cell "25" [ref=e417]
+          - cell "15.0%" [ref=e418]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e419]:
+            - generic [ref=e420]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "39 全息贴纸 | 示例高波动 Sticker · 贴纸 · 中价 ECO ¥105.60 BUFF ¥126.27 1.69x 60.1% 3 到 7 天 36 25.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e421] [cursor=pointer]:
+          - cell "39" [ref=e422]:
+            - generic [ref=e423]: "39"
+          - cell "全息贴纸 | 示例高波动 Sticker · 贴纸 · 中价" [ref=e424]:
+            - strong [ref=e425]: 全息贴纸 | 示例高波动
+            - generic [ref=e426]: Sticker · 贴纸 · 中价
+          - cell "ECO ¥105.60" [ref=e427]
+          - cell "BUFF ¥126.27" [ref=e428]
+          - cell "1.69x" [ref=e429]
+          - cell "60.1%" [ref=e430]
+          - cell "3 到 7 天" [ref=e431]
+          - cell "36" [ref=e432]
+          - cell "25.0%" [ref=e433]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e434]:
+            - generic [ref=e435]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "38 运动手套 | 欧米伽 久经沙场 Gloves · 手套 · 高价 ECO ¥4032.00 BUFF ¥4499.04 1.45x 65.2% 7 天以上 18 17.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e436] [cursor=pointer]:
+          - cell "38" [ref=e437]:
+            - generic [ref=e438]: "38"
+          - cell "运动手套 | 欧米伽 久经沙场 Gloves · 手套 · 高价" [ref=e439]:
+            - strong [ref=e440]: 运动手套 | 欧米伽 久经沙场
+            - generic [ref=e441]: Gloves · 手套 · 高价
+          - cell "ECO ¥4032.00" [ref=e442]
+          - cell "BUFF ¥4499.04" [ref=e443]
+          - cell "1.45x" [ref=e444]
+          - cell "65.2%" [ref=e445]
+          - cell "7 天以上" [ref=e446]
+          - cell "18" [ref=e447]
+          - cell "17.0%" [ref=e448]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e449]:
+            - generic [ref=e450]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+        - row "37 爪子刀 | 渐变之色 略有磨损 Knife · 刀具 · 高价 ECO ¥9408.00 BUFF ¥10497.76 1.52x 62.5% 7 天以上 9 19.0% UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e451] [cursor=pointer]:
+          - cell "37" [ref=e452]:
+            - generic [ref=e453]: "37"
+          - cell "爪子刀 | 渐变之色 略有磨损 Knife · 刀具 · 高价" [ref=e454]:
+            - strong [ref=e455]: 爪子刀 | 渐变之色 略有磨损
+            - generic [ref=e456]: Knife · 刀具 · 高价
+          - cell "ECO ¥9408.00" [ref=e457]
+          - cell "BUFF ¥10497.76" [ref=e458]
+          - cell "1.52x" [ref=e459]
+          - cell "62.5%" [ref=e460]
+          - cell "7 天以上" [ref=e461]
+          - cell "9" [ref=e462]
+          - cell "19.0%" [ref=e463]
+          - cell "UU / BUFF / C5 / ECO / IGXE 模拟聚合" [ref=e464]:
+            - generic [ref=e465]: UU / BUFF / C5 / ECO / IGXE 模拟聚合
+  - generic [ref=e466]:
+    - article [ref=e467]:
+      - generic [ref=e468]:
+        - paragraph [ref=e469]: 方向一
+        - heading "Steam 余额到人民币" [level=2] [ref=e470]
+      - generic [ref=e471]:
+        - generic [ref=e472]:
+          - generic [ref=e473]: Steam 余额
+          - spinbutton "Steam 余额 余额" [ref=e474]: "500"
+          - generic [ref=e475]: 余额
+        - generic [ref=e476]:
+          - generic [ref=e477]: 回收折扣
+          - spinbutton "回收折扣 例如 0.72" [ref=e478]: "0.72"
+          - generic [ref=e479]: 例如 0.72
+        - generic [ref=e480]:
+          - generic [ref=e481]: 平台手续费
+          - spinbutton "平台手续费 例如 0.03" [ref=e482]: "0.03"
+          - generic [ref=e483]: 例如 0.03
+      - generic [ref=e484]:
+        - generic [ref=e485]:
+          - text: 折扣后估值
+          - strong [ref=e486]: ¥360.00
+        - generic [ref=e487]:
+          - text: 手续费后到手
+          - strong [ref=e488]: ¥349.20
+        - generic [ref=e489]:
+          - text: 预计损耗率
+          - strong [ref=e490]: 30.2%
+    - article [ref=e491]:
+      - generic [ref=e492]:
+        - paragraph [ref=e493]: 方向二
+        - heading "人民币到 Steam 余额" [level=2] [ref=e494]
+      - generic [ref=e495]:
+        - generic [ref=e496]:
+          - generic [ref=e497]: 人民币预算
+          - spinbutton "人民币预算 元" [ref=e498]: "300"
+          - generic [ref=e499]: 元
+        - generic [ref=e500]:
+          - generic [ref=e501]: 第三方买入价
+          - spinbutton "第三方买入价 元/件" [ref=e502]: "78"
+          - generic [ref=e503]: 元/件
+        - generic [ref=e504]:
+          - generic [ref=e505]: Steam 出售价
+          - spinbutton "Steam 出售价 余额/件" [ref=e506]: "126"
+          - generic [ref=e507]: 余额/件
+        - generic [ref=e508]:
+          - generic [ref=e509]: Steam 手续费
+          - spinbutton "Steam 手续费 例如 0.15" [ref=e510]: "0.15"
+          - generic [ref=e511]: 例如 0.15
+      - generic [ref=e512]:
+        - generic [ref=e513]:
+          - text: 可买件数
+          - strong [ref=e514]: 3 件
+        - generic [ref=e515]:
+          - text: 实际花费
+          - strong [ref=e516]: ¥234.00
+        - generic [ref=e517]:
+          - text: 预计 Steam 到账
+          - strong [ref=e518]: ¥321.30
+        - generic [ref=e519]:
+          - text: 余额放大率
+          - strong [ref=e520]: 1.37x
+  - generic [ref=e521]:
+    - generic [ref=e522]:
+      - generic [ref=e523]:
+        - paragraph [ref=e524]: MVP 榜单
+        - heading "饰品性价比示例" [level=2] [ref=e525]
+      - paragraph [ref=e526]: 点击一行查看详情
+    - table [ref=e528]:
+      - rowgroup [ref=e529]:
+        - row "饰品 游戏 第三方买入 Steam 出售 放大率 回收率 活跃度 风险" [ref=e530]:
+          - columnheader "饰品" [ref=e531]
+          - columnheader "游戏" [ref=e532]
+          - columnheader "第三方买入" [ref=e533]
+          - columnheader "Steam 出售" [ref=e534]
+          - columnheader "放大率" [ref=e535]
+          - columnheader "回收率" [ref=e536]
+          - columnheader "活跃度" [ref=e537]
+          - columnheader "风险" [ref=e538]
+      - rowgroup [ref=e539]:
+        - row "AK-47 | 红线 略有磨损 CS2 ¥78.00 ¥126.00 1.43x 71.2% 高 中" [ref=e540] [cursor=pointer]:
+          - cell "AK-47 | 红线 略有磨损" [ref=e541]
+          - cell "CS2" [ref=e542]
+          - cell "¥78.00" [ref=e543]
+          - cell "¥126.00" [ref=e544]
+          - cell "1.43x" [ref=e545]
+          - cell "71.2%" [ref=e546]
+          - cell "高" [ref=e547]
+          - cell "中" [ref=e548]:
+            - generic [ref=e549]: 中
+        - row "USP-S | 通往地狱 门票 久经沙场 CS2 ¥12.00 ¥20.00 1.48x 69.2% 高 低" [ref=e550] [cursor=pointer]:
+          - cell "USP-S | 通往地狱 门票 久经沙场" [ref=e551]
+          - cell "CS2" [ref=e552]
+          - cell "¥12.00" [ref=e553]
+          - cell "¥20.00" [ref=e554]
+          - cell "1.48x" [ref=e555]
+          - cell "69.2%" [ref=e556]
+          - cell "高" [ref=e557]
+          - cell "低" [ref=e558]:
+            - generic [ref=e559]: 低
+        - row "AWP | 巨虫传说 略有磨损 CS2 ¥29.00 ¥45.00 1.37x 74.2% 高 低" [ref=e560] [cursor=pointer]:
+          - cell "AWP | 巨虫传说 略有磨损" [ref=e561]
+          - cell "CS2" [ref=e562]
+          - cell "¥29.00" [ref=e563]
+          - cell "¥45.00" [ref=e564]
+          - cell "1.37x" [ref=e565]
+          - cell "74.2%" [ref=e566]
+          - cell "高" [ref=e567]
+          - cell "低" [ref=e568]:
+            - generic [ref=e569]: 低
+        - row "M4A1-S | 噩梦 久经沙场 CS2 ¥55.00 ¥89.00 1.43x 71.1% 高 中" [ref=e570] [cursor=pointer]:
+          - cell "M4A1-S | 噩梦 久经沙场" [ref=e571]
+          - cell "CS2" [ref=e572]
+          - cell "¥55.00" [ref=e573]
+          - cell "¥89.00" [ref=e574]
+          - cell "1.43x" [ref=e575]
+          - cell "71.1%" [ref=e576]
+          - cell "高" [ref=e577]
+          - cell "中" [ref=e578]:
+            - generic [ref=e579]: 中
+        - row "格洛克 18 | 时尚 略有磨损 CS2 ¥18.00 ¥29.00 1.43x 71.6% 中 低" [ref=e580] [cursor=pointer]:
+          - cell "格洛克 18 | 时尚 略有磨损" [ref=e581]
+          - cell "CS2" [ref=e582]
+          - cell "¥18.00" [ref=e583]
+          - cell "¥29.00" [ref=e584]
+          - cell "1.43x" [ref=e585]
+          - cell "71.6%" [ref=e586]
+          - cell "中" [ref=e587]
+          - cell "低" [ref=e588]:
+            - generic [ref=e589]: 低
+        - row "沙漠之鹰 | 印花集 久经沙场 CS2 ¥245.00 ¥385.00 1.39x 72.6% 中 中" [ref=e590] [cursor=pointer]:
+          - cell "沙漠之鹰 | 印花集 久经沙场" [ref=e591]
+          - cell "CS2" [ref=e592]
+          - cell "¥245.00" [ref=e593]
+          - cell "¥385.00" [ref=e594]
+          - cell "1.39x" [ref=e595]
+          - cell "72.6%" [ref=e596]
+          - cell "中" [ref=e597]
+          - cell "中" [ref=e598]:
+            - generic [ref=e599]: 中
+        - row "AK-47 | 二西莫夫 久经沙场 CS2 ¥218.00 ¥350.00 1.42x 71.2% 中 中" [ref=e600] [cursor=pointer]:
+          - cell "AK-47 | 二西莫夫 久经沙场" [ref=e601]
+          - cell "CS2" [ref=e602]
+          - cell "¥218.00" [ref=e603]
+          - cell "¥350.00" [ref=e604]
+          - cell "1.42x" [ref=e605]
+          - cell "71.2%" [ref=e606]
+          - cell "中" [ref=e607]
+          - cell "中" [ref=e608]:
+            - generic [ref=e609]: 中
+        - row "AWP | 黑色魅影 久经沙场 CS2 ¥155.00 ¥238.00 1.36x 74.6% 中 中" [ref=e610] [cursor=pointer]:
+          - cell "AWP | 黑色魅影 久经沙场" [ref=e611]
+          - cell "CS2" [ref=e612]
+          - cell "¥155.00" [ref=e613]
+          - cell "¥238.00" [ref=e614]
+          - cell "1.36x" [ref=e615]
+          - cell "74.6%" [ref=e616]
+          - cell "中" [ref=e617]
+          - cell "中" [ref=e618]:
+            - generic [ref=e619]: 中
+  - generic [ref=e620]:
+    - generic [ref=e621]:
+      - paragraph [ref=e622]: 饰品详情
+      - heading "AK-47 | 红线 略有磨损" [level=2] [ref=e623]
+    - generic [ref=e624]:
+      - generic [ref=e625]:
+        - generic [ref=e626]:
+          - text: 最佳买入
+          - strong [ref=e627]: ECO ¥74.88
+        - generic [ref=e628]:
+          - text: Steam 出售
+          - strong [ref=e629]: ¥126.00
+        - generic [ref=e630]:
+          - text: 余额放大率
+          - strong [ref=e631]: 1.43x
+        - generic [ref=e632]:
+          - text: 回收率
+          - strong [ref=e633]: 71.2%
+        - generic [ref=e634]:
+          - text: 综合评分
+          - strong [ref=e635]: "72"
+        - generic [ref=e636]:
+          - text: 预计成交
+          - strong [ref=e637]: 24 小时内
+      - generic [ref=e638]:
+        - heading "优势" [level=3] [ref=e639]
+        - list [ref=e640]:
+          - listitem [ref=e641]: 315 次 7 天模拟成交
+          - listitem [ref=e642]: 24 小时内成交时间估算
+          - listitem [ref=e643]: 流动性参考较好
+      - generic [ref=e644]:
+        - heading "风险" [level=3] [ref=e645]
+        - list [ref=e646]:
+          - listitem [ref=e647]: 7 天价格波动约 8.0%
+          - listitem [ref=e648]: 买卖价差约 11.0%
+      - generic [ref=e649]:
+        - heading "适合人群" [level=3] [ref=e650]
+        - paragraph [ref=e651]: 适合愿意在收益和风险之间做平衡的用户。
+      - generic [ref=e652]:
+        - heading "评分拆解" [level=3] [ref=e653]
+        - generic [ref=e654]:
+          - generic [ref=e655]:
+            - generic [ref=e656]: 收益
+            - strong [ref=e659]: "45"
+          - generic [ref=e660]:
+            - generic [ref=e661]: 流动性
+            - strong [ref=e664]: "97"
+          - generic [ref=e665]:
+            - generic [ref=e666]: 稳定性
+            - strong [ref=e669]: "71"
+          - generic [ref=e670]:
+            - generic [ref=e671]: 价差健康
+            - strong [ref=e674]: "71"
+          - generic [ref=e675]:
+            - generic [ref=e676]: 数据质量
+            - strong [ref=e679]: "94"
+          - generic [ref=e680]:
+            - generic [ref=e681]: 手续费健康
+            - strong [ref=e684]: "64"
+          - generic [ref=e685]:
+            - generic [ref=e686]: 预算适配
+            - strong [ref=e689]: "82"
+  - generic [ref=e690]:
+    - generic [ref=e691]:
+      - paragraph [ref=e692]: 数据说明
+      - heading "第一版只做估算，不做交易建议" [level=2] [ref=e693]
+    - paragraph [ref=e694]: 当前所有饰品价格都是模拟数据，目的是验证页面结构和计算逻辑。 真实价格会受到市场波动、成交量、手续费、平台规则、汇率和饰品状态影响。
+    - paragraph [ref=e695]: 后续接入真实数据前，页面上的放大率、回收率和风险等级都只能作为理解产品思路的示例。
